@@ -1,0 +1,29 @@
+h1 {
+    text-align: center;
+}
+
+#tip-form {
+    border: 1px solid black;
+    padding: 5vh;
+    display: grid;
+    gap: 4vh;
+    justify-content: center;
+    background-color: rgb(232, 233, 194);
+}
+
+.amount {
+    font-weight: bold;
+    font-size: large;
+}
+
+#button {
+    background: rgb(46, 166, 236);
+    color: white;
+    padding: 1vh;
+}
+
+#result {
+    border: 1px solid black;
+    text-align: center;
+    background-color: rgb(101, 215, 204)
+}
